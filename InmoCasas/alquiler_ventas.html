@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ventas y Alquiler - InmoCasas</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="alquiler_venta.html">Alquiler y Venta</a>
+        <a href="servicios.html">Servicios</a>
+    </nav>
+
+    <section>
+        <caption><h2>Catálogo Disponibilidad</h2></caption>
+        <table>
+            <thead>
+                <tr><th>Tipo</th><th>Precio</th><th>Zona</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Apartamento</td><td>$500/mes</td><td>Centro</td></tr>
+                <tr><td>Mansión</td><td>$2,000,000</td><td>Costa</td></tr>
+            </tbody>
+            <tfoot>
+                <tr><td colspan="3">Precios sujetos a cambio sin previo aviso.</td></tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <section>
+        <form action="#">
+            <fieldset>
+                <legend>Filtro de Búsqueda</legend>
+                <label>Nombre:</label>
+                <input type="text" name="user" value="Cliente">
+                
+                <label>Password:</label>
+                <input type="password" name="pass">
+
+                <label>Operación:</label>
+                <input type="radio" name="tipo" value="Venta" checked> Venta
+                <input type="radio" name="tipo" value="Alquiler"> Alquiler
+
+                <label>Extras:</label>
+                <input type="checkbox" name="garage"> Garaje
+                
+                <label>Ciudad:</label>
+                <select name="city" size="1">
+                    <optgroup label="España">
+                        <option value="mad" selected>Madrid</option>
+                        <option value="bar">Barcelona</option>
+                    </optgroup>
+                </select>
+
+                <textarea name="comentarios" rows="4" cols="30">Escribe aquí tus dudas...</textarea>
+                
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Limpiar">
+                <button type="button" value="Aceptar">Click Informativo</button>
+            </fieldset>
+        </form>
+    </section>
+
+    <div style="display:none">
+        <img src="a1.jpg" alt=""><img src="a2.jpg" alt=""><img src="a3.jpg" alt=""><img src="a4.jpg" alt="">
+        <video src="v1.mp4"></video><video src="v2.mp4"></video>
+        <audio src="au1.mp3"></audio><audio src="au2.mp3"></audio>
+    </div>
+</body>
+</html>

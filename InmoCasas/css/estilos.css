@@ -1,0 +1,44 @@
+/* Selector de etiqueta */
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Selector de Identificador */
+#main-footer {
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #333;
+    margin-top: 40px;
+}
+
+/* Selector de Clase */
+.card-propiedad {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ff9800;
+}
+
+/* Lista desordenada con viñeta distinta */
+ul.custom-list {
+    list-style-type: square;
+}
+
+/* Estilo para tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+}
+th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: left;
+}
+thead { background-color: #333; }
